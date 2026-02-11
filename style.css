@@ -1,0 +1,128 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #ffe6f0;
+}
+
+/* Card */
+.card {
+  background: white;
+  border: 10px solid #ffc0cb;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.5s ease;
+}
+
+/* Header */
+h1 {
+  color: #ff69b4;
+  font-family: 'Pacifico', cursive;
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+/* Question */
+p {
+  color: #333;
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+/* Character image */
+img {
+  width: 150px;
+  margin-bottom: 20px;
+  transition: all 0.5s ease;
+}
+
+/* Buttons layout */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.yes-container,
+.no-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* Buttons */
+button {
+  border: none;
+  padding: 15px 25px;
+  font-size: 1em;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#yes {
+  background-color: #4CAF50;
+  color: white;
+}
+
+#no {
+  background-color: #f44336;
+  color: white;
+}
+
+/* Confetti */
+.confetti {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.piece {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background-color: red;
+  top: 0;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  0% { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(400px) rotate(360deg); }
+}
+
+/* Mobile adjustments */
+@media screen and (max-width: 480px) {
+  h1 {
+    font-size: 1.5em;
+  }
+  p {
+    font-size: 1em;
+  }
+  img {
+    width: 120px;
+  }
+  button {
+    padding: 12px 20px;
+    font-size: 0.9em;
+  }
+}
